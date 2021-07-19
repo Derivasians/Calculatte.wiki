@@ -65,7 +65,8 @@ public static double revolve(double a, double b, double axis, Function functionT
 
 Make sure to actually return the y-value of the embedded function. 
 ```java
-Function function = x -> embeddedFunction.f(x);
+Function function = x -> embeddedFunction.f(x); // Correct.
+Function function = x -> embeddedFunction; // Incorrect.
 ```
 
 [function]: https://github.com/Derivasians/Calculatte/blob/main/src/main/java/io/github/derivasians/calculatte/Function.java
