@@ -2,7 +2,7 @@ The backbone of calculus are algebraic functions. Almost every method in Calcula
 Whether you are integrating a function, taking a volume of revolution, or finding the volume of a known 
 cross-section—you are using an algebraic function.
 
-In Calculatte, all functions `implements` the `Function` interface. The `Function` interface is defined under 
+In Calculatte, all functions are `implements` of the `Function` interface. The `Function` interface is defined under 
 [Function.java][function] as
 ```java
 /**
