@@ -46,8 +46,8 @@ public class TwoX implements Function {
 }
 ```
 
-Note that you can embed functions within functions. An example of this can be seen in volume of revolutions 
-calculations. In the source code of Calculatte, you can see how the [`revolve()`][revolve] method works by embedding the
+You can also embed functions within functions. An example of this can be seen in volume of revolutions 
+calculations. In the source code of Calculatte, you can see how the `revolve()` method works by embedding the
 top and bottom function into the squared and offset version of themselves.
 ```java
 public static double revolve(double a, double b, double axis, Function functionTop, Function functionBottom) {
@@ -63,11 +63,10 @@ public static double revolve(double a, double b, double axis, Function functionT
 }
 ```
 
-Make sure to actually return the y-value of the embedded function. 
+Make sure to return the y-value of the embedded function. 
 ```java
 Function function = x -> embeddedFunction.f(x); // Correct.
 Function function = x -> embeddedFunction; // Incorrect.
 ```
 
 [function]: https://github.com/Derivasians/Calculatte/blob/main/src/main/java/io/github/derivasians/calculatte/Function.java
-[revolve]: https://github.com/Derivasians/Calculatte/blob/main/src/main/java/io/github/derivasians/calculatte/Calculatte.java#L170
