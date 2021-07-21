@@ -8,6 +8,7 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 
 ## General Policy
 * All PRs must be reviewed by at least ONE other person.
+* All unit tests must pass before a PR can be merged.
 * Our default merge is squash merge.
 * All commit messages for user-created code must be meaningful.
 * We use [Semantic Versioning 2.0.0](https://semver.org/).
