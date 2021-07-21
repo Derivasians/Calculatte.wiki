@@ -4,12 +4,27 @@ There are 3 places where a chain or singular commit can start. Either in the fea
 * If you have finished a feature, then you can re-integrate it into the main branch. 
 * Small changes and hotfixes can be made directly into the main branch. 
 * Once all desired changes are finished for the next release, the main branch can be merged into the release branch.
-* Once the release branch has been bug-fixed, a release can be published (this will automatically  create a new tag).
+* Once the release branch has been bug-fixed, a release can be published (this will automatically create a new tag).
+
+## General Policy
+* All PRs must be reviewed by at least ONE other person.
+* Our default merge is squash merge.
+* All commit messages for user-created code must be meaningful.
+* We use [Semantic Versioning 2.0.0](https://semver.org/).
 
 ## feature Branch Policy
+* Only merges into the main branch.
+* Does not accept merges.
 
 ## main Branch Policy
+* Only merges into release branch.
+* Only accepts merges from the feature branch.
+* Only commits for bug-fixes and small features that do not necessitate their own branch are allowed.
 
 ## release Branch Policy
+* Does not merge.
+* Only accepts merges from the main branch. 
+* Only commits to bug-fix are allowed in the release branch.
 
 ## Tag Release Policy
+* The release branch must be reviewed by at least TWO persons before a release can be published.
