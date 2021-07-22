@@ -26,6 +26,7 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 * Does not merge into other branches.
 * Only accepts merges from the main branch. 
 * Only commits to bug-fix are allowed in the release branch.
+* Commits pertaining to the documentation website, generated from the JavaDoc, should only occur here.
 
 ## Tag Release Policy
 * The release branch must be reviewed by at least TWO persons before a release can be published.
