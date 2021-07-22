@@ -29,3 +29,4 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 
 ## Tag Release Policy
 * The release branch must be reviewed by at least TWO persons before a release can be published.
+* All unit tests must pass before a release can be published.
