@@ -23,7 +23,7 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 * Only commits for bug-fixes and small features that do not necessitate their own branch are allowed.
 
 ## release Branch Policy
-* Does not merge.
+* Does not merge into other branches.
 * Only accepts merges from the main branch. 
 * Only commits to bug-fix are allowed in the release branch.
 
