@@ -6,6 +6,19 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 * Once all desired changes are finished for the next release, the main branch can be merged into the release branch.
 * Once the release branch has been bug-fixed, a release can be published (this will automatically create a new tag).
 
+## Steps for Feature Integration
+## Scenario 1
+1. If a feature is large enough to necessitate it's own branch, add it to the feature branch, or re-create the feature branch if it has been recently emrged.
+2. Once the features in the feature branch are finished, they can be merged back into the main branch. This PR MUST be reviewed by at least ONE other person.
+3. Bug-fixes from down stream can be continuously merged back into the feature branch.
+
+## Scenario 2
+1. If a feature does not necessiate it's own branch, it can be added to the main branch.
+
+## Steps to Prepare for Release
+1. Once all features wanted for the next release are in main, they can be merged into the release branch.
+2. Here in the release branch, ONLY bug-fixes are allowed.
+
 ## General Policy
 * All PRs must be reviewed by at least ONE other person.
 * All unit tests must pass before a PR can be merged.
