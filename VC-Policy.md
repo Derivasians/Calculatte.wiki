@@ -16,6 +16,7 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 ## feature Branch Policy
 * Only merges into the main branch.
 * Does not accept merges.
+* Once a PR is merged, the feature branch can be deleted.
 
 ## main Branch Policy
 * Only merges into release branch.
@@ -27,6 +28,7 @@ There are 3 places where a commit can start. Either in the feature branch, main 
 * Only accepts merges from the main branch. 
 * Only commits to bug-fix are allowed in the release branch.
 * Commits pertaining to the documentation website, generated from the JavaDoc, should only occur here.
+* Once a feature has been published, the release branch can be deleted.
 
 ## Tag Release Policy
 * The release branch must be reviewed by at least TWO persons before a release can be published.
