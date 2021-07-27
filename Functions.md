@@ -78,7 +78,7 @@ Calculatte also supports the use of piecewise functions. Take the following piec
 The code for the above piecewise function would be defined like so.
 ```java
 // With lambdas
-Function Piece = x -> {
+Function piecewise = x -> {
     if (x < 0) {                // x < 0
         return 1;                   // y = 1
     } else if (x < 3) {         // 0 <= x < 3
