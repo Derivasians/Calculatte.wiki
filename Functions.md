@@ -71,12 +71,24 @@ Function function = x -> embeddedFunction; // Incorrect.
 ```
 
 ## Piecewise Functions
-To define the following piecewise function, you can override the `Function` interface.
+Calculatte also supports the use of piecewise functions. Take the following piecewise function.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\bg_white&space;f(x)&space;=&space;\left\{\begin{matrix}&space;1,\&space;x&space;<&space;0&space;\\&space;x,\&space;0&space;\leq&space;x&space;<&space;3&space;\\&space;x^2,\&space;x&space;\geq&space;3&space;\end{matrix}\right." target="_blank"><img src="https://latex.codecogs.com/png.latex?\bg_white&space;f(x)&space;=&space;\left\{\begin{matrix}&space;1,\&space;x&space;<&space;0&space;\\&space;x,\&space;0&space;\leq&space;x&space;<&space;3&space;\\&space;x^2,\&space;x&space;\geq&space;3&space;\end{matrix}\right." title="f(x) = \left\{\begin{matrix} 1,\ x < 0 \\ x,\ 0 \leq x < 3 \\ x^2,\ x \geq 3 \end{matrix}\right." /></a>
 
 The code for the above piecewise function would be defined like so.
 ```java
+// With lambdas
+Function Piece = x -> {
+    if (x < 0) {
+        return 1;
+    } else if (x < 3) {
+        return x;
+    } else {
+        return Math.pow(x, 2);
+    }
+};
+
+// Without lambdas
 Function piecewise = new Function() {
     @Override
     public double f(double x) {
