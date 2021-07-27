@@ -46,6 +46,7 @@ public class TwoX implements Function {
 }
 ```
 
+## Embedded Functions
 You can also embed functions within functions. An example of this can be seen in volume of revolutions 
 calculations. In the source code of Calculatte, you can see how the `revolve()` method works by embedding the
 top and bottom function into the squared and offset version of themselves.
@@ -67,6 +68,27 @@ Make sure to return the y-value of the embedded function.
 ```java
 Function function = x -> embeddedFunction.f(x); // Correct.
 Function function = x -> embeddedFunction; // Incorrect.
+```
+
+## Piecewise Functions
+To define the following piecewise function, you can override the `Function` interface.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\bg_white&space;f(x)&space;=&space;\left\{\begin{matrix}&space;1,\&space;x&space;<&space;0&space;\\&space;x,\&space;0&space;\leq&space;x&space;<&space;3&space;\\&space;x^2,\&space;x&space;\geq&space;3&space;\end{matrix}\right." target="_blank"><img src="https://latex.codecogs.com/png.latex?\bg_white&space;f(x)&space;=&space;\left\{\begin{matrix}&space;1,\&space;x&space;<&space;0&space;\\&space;x,\&space;0&space;\leq&space;x&space;<&space;3&space;\\&space;x^2,\&space;x&space;\geq&space;3&space;\end{matrix}\right." title="f(x) = \left\{\begin{matrix} 1,\ x < 0 \\ x,\ 0 \leq x < 3 \\ x^2,\ x \geq 3 \end{matrix}\right." /></a>
+
+The code for the above piecewise function would like so.
+```java
+Function piecewise = new Function() {
+    @Override
+    public double f(double x) {
+        if (x < 0) { // x < 0
+            return 1; // y = 1
+        } else if (x < 3) { // 0 <= x < 3
+            return x; // y = x
+        } else { // x >= 3
+            return Math.pow(x, 2); // y = x^2
+        }
+    }
+};
 ```
 
 [function]: https://github.com/Derivasians/Calculatte/blob/main/src/main/java/io/github/derivasians/calculatte/Function.java
