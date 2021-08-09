@@ -51,7 +51,7 @@ You can also embed functions within functions. An example of this can be seen in
 calculations. In the source code of Calculatte, you can see how the `revolve()` method works by embedding the
 top and bottom function into the squared and offset version of themselves.
 ```java
-public static double revolve(double a, double b, double axis, Function functionTop, Function functionBottom) {
+public double revolve(double a, double b, double axis, Function functionTop, Function functionBottom) {
     // The top function with the axis offset, squared.
     Function squaredFunctionTop = x -> Math.pow(axis - functionTop.f(x), 2);
 
@@ -59,8 +59,8 @@ public static double revolve(double a, double b, double axis, Function functionT
     Function squaredFunctionBottom = x -> Math.pow(axis - functionBottom.f(x), 2);
 
     // Split the volume of revolution formula into two separate integrals.
-    double volume = Math.PI * (integrate(a, b, squaredFunctionTop) - integrate(a, b, squaredFunctionBottom));
-    return round(volume, CalculatteEnvironment.REVOLUTION_ROUNDING_DECIMAL_PLACES);
+    double volume = Math.PI * (integrateRaw(a, b, squaredFunctionTop) - integrate(a, b, squaredFunctionBottom));
+    return round(volume, revolutionRoundingDecimalPlaces);
 }
 ```
 
